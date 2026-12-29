@@ -2,10 +2,10 @@ import { GraduationCap, Mail, Phone, MapPin } from "lucide-react";
 import { personalInfo } from "../data/portfolio";
 
 const stats = [
-  { label: "CGPA", value: "8.19" },
+  { label: "CGPA (up to 4th Sem)", value: "8.19" },
   { label: "Problems Solved", value: "1500+" },
-  { label: "Projects Built", value: "3+" },
-  { label: "Certifications", value: "5+" },
+  { label: "Projects Built", value: "4+" },
+  { label: "Certifications", value: "7+" },
 ];
 
 export default function About() {
@@ -34,11 +34,11 @@ export default function About() {
 </h3>
 
 <p className="text-slate-400 leading-relaxed mb-6">
-  I am a passionate B.E Computer Science and Engineering student at Sri Eshwar College of Engineering, currently in my third semester. I have a strong interest in building scalable and user-friendly web applications, with a focus on the MERN stack (MongoDB, Express.js, React.js, Node.js).
+  I am a passionate B.E Computer Science and Engineering student at Sri Eshwar College of Engineering. I have a strong interest in building scalable and user-friendly web applications, with a focus on the MERN stack (MongoDB, Express.js, React.js, Node.js).
 </p>
 
 <p className="text-slate-400 leading-relaxed mb-6">
-  I have hands-on experience through academic projects and internships, where I developed real-world applications such as portfolio websites, tracking systems, and full-stack platforms. I enjoy turning ideas into practical solutions.
+  I have hands-on experience through academic and personal projects, building applications such as repository analysis tools, tracking systems, and full-stack platforms. I enjoy turning ideas into practical solutions.
 </p>
 
 <p className="text-slate-400 leading-relaxed mb-8">

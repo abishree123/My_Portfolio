@@ -5,7 +5,7 @@ export const personalInfo = {
   email: "abishree.r2024cse@sece.ac.in",
   college: "Sri Eshwar College of Engineering",
   tagline: "Passionate about building impactful software solutions",
-  resumeFile: "/ABI_SHREE_RESUME..pdf",
+  resumeFile: "/ABI_SHREE_RESUME....pdf",
   photo: "/img/profile.jpeg",
 };
 
@@ -40,6 +40,14 @@ export const education = [
 ];
 
 export const projects = [
+  {
+    title: "GitHealth – Intelligent Open-Source Repository Health Analysis System",
+    subtitle: "Streamlit Application",
+    tech: ["Python", "Streamlit", "GitHub REST API", "Random Forest", "SQLite", "CSV"],
+    description:
+      "Built a Streamlit application that assesses open-source repository health using GitHub REST API data and a Random Forest model. Implemented health scoring, risk detection, SQLite-based history tracking, repository comparison, and CSV reporting.",
+    link: "https://github.com/abishree123/GitHealth",
+  },
 {
   title: "Smart Deadline Tracker",
   subtitle: "Web Application",
@@ -84,12 +92,26 @@ export const achievements = [
   },
 ];
 
+export const internships = [
+  {
+    role: "Winter Intern",
+    organization: "NIELIT Calicut",
+    duration: "3 Weeks · November–December 2026",
+    highlights: [
+      "Gained hands-on experience in networking using Cisco Packet Tracer, cybersecurity, and Linux commands.",
+      "Explored password security, malware detection, and cloud computing using AWS EC2.",
+    ],
+  },
+];
+
 export const certifications = [
   { name: "Mastering In Data Structures Using C++", issuer: "Udemy", year: "2025" },
   { name: "C Programming Hands On", issuer: "SkillRack", year: "2025" },
   { name: "Top DBMS Interview Questions", issuer: "CodeChef", year: "2025" },
   { name: "SQL (Basic)", issuer: "HackerRank", year: "2025" },
-  { name: "Design Thinking - A Primer", issuer: "Nptel", year: "2026"},
+  { name: "Spoken Tutorial – C and C++", issuer: "IIT Bombay", year: "2024" },
+  { name: "Design Thinking - A Primer", issuer: "NPTEL", year: "2026" },
+  { name: "Organizational Behaviour", issuer: "NPTEL", year: "2026" },
 ];
 
 export const codingProfiles = [
